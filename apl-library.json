@@ -1,20 +1,20 @@
 {
-  "name": "bmcs_cross_section",
-  "package": "bmcs-cross-section",
-  "version": "1.0.0",
-  "title": "مكتبة bmcs_cross_section — مكتبة bmcs_cross_section للغة APL للغة APL",
-  "description": "مكتبة bmcs_cross_section للغة APL. كلمات عربية للغة APL تلف حزمة bmcs_cross_section.",
-  "entry": "bmcs_cross_section_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bmcs-cross-section"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bmcs_cross_section"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bmcs_cross_section"
+ "name": "bmcs_cross_section",
+ "package": "bmcs-cross-section",
+ "version": "1.0.0",
+ "title": "مكتبة bmcs_cross_section للغة APL",
+ "description": "مكتبة bmcs_cross_section للغة APL. كلمات عربية للغة APL تلف حزمة bmcs_cross_section.",
+ "entry": "bmcs_cross_section_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bmcs-cross-section"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bmcs_cross_section"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bmcs_cross_section"
 }
