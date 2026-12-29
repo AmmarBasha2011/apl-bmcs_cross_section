@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bmcs_cross_section للغة APL
 
 مكتبة bmcs_cross_section للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bmcs_cross_section`.
